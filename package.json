@@ -47,7 +47,7 @@
     "@advanced-rest-client/idb-store": "^1.0.0",
     "@advanced-rest-client/monaco-support": "^1.0.1",
     "@advanced-rest-client/pouchdb-quick-search": "^2.0.3",
-    "@commitlint/cli": "^16.1.0",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^16.0.0",
     "@open-wc/eslint-config": "^7.0.0",
     "@types/chai": "^4.2.18",
@@ -94,7 +94,7 @@
     "jexl": "^2.3.0",
     "live-plugin-manager": "^0.17.1",
     "mime-types": "^2.1.31",
-    "semver": "^7.3.5",
+    "semver": "^7.8.6",
     "uuid": "^8.3.2",
     "winston": "^3.3.3"
   },
